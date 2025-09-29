@@ -2,7 +2,7 @@ package ru.nsu.krpo.gruzowiki.transportation.service.api.dto.carrier
 
 import java.time.LocalDate
 
-data class GetCarriesProfileResponse(
+data class CarriesResponse(
     val firstName: String = "",
     val secondName: String = "",
     val thirdName: String = "",

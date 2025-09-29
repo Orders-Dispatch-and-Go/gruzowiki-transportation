@@ -2,7 +2,11 @@ package ru.nsu.krpo.gruzowiki.transportation.service.api
 
 object ApiPath {
 
-    const val CARRIER: String = "carrier"
+    const val CARRIER = "carrier"
 
-    const val PROFILE: String = "profile"
+    const val CONSIGNER = "consigner"
+
+    const val PROFILE = "profile"
+
+    const val ID = "/{id}";
 }

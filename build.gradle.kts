@@ -23,13 +23,19 @@ repositories {
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-web")
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+	implementation ("org.springframework.boot:spring-boot-starter-validation")
 
 	implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
 
 	runtimeOnly("org.postgresql:postgresql")
 
+	implementation ("org.mapstruct:mapstruct:1.6.0")
+	annotationProcessor ("org.mapstruct:mapstruct-processor:1.6.0")
+
 //	implementation("org.projectlombok:lombok:1.18.38")
+
+	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.6.0")
 
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")

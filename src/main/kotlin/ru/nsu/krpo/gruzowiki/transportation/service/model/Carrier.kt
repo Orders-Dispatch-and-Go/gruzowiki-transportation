@@ -1,14 +1,13 @@
 package ru.nsu.krpo.gruzowiki.transportation.service.model
 
-import jakarta.persistence.*
+import jakarta.persistence.Entity
+import jakarta.persistence.Id
+import jakarta.persistence.Table
 
 @Entity
-@Table
+@Table(name = "carriers")
 class Carrier() {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     val id: Int = 0
-
-    
 }
