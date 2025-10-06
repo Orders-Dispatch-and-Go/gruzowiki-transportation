@@ -8,26 +8,25 @@ import java.util.*
 
 @Entity
 @Table(name = "trips")
-class Trip {
-
+class Trip(
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    val id: UUID? = null
+    val id: UUID? = null,
 
     @Column(name = "from")
-    var fromId: Int? = null
+    var fromId: Int? = null,
 
     @Column(name = "to")
-    var toId: Int? = null
+    var toId: Int? = null,
 
     @Column(name = "started_at")
-    var startedAt: LocalDateTime? = null
+    var startedAt: LocalDateTime? = null,
 
     @Column(name = "end_at")
-    var endAt: LocalDateTime? = null
+    var endAt: LocalDateTime? = null,
 
     var status: String? = null
-
+) {
     @ManyToOne
     @JoinColumn(name = "carrier")
     var carrier: Carrier? = null

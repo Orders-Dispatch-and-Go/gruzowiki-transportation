@@ -5,20 +5,19 @@ import java.util.*
 
 @Entity
 @Table(name = "cargo")
-class Cargo {
-
+class Cargo(
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    var id: UUID? = null
+    var id: UUID? = null,
 
-    var length: Int? = null
+    var length: Int? = null,
 
-    var width: Int? = null
+    var width: Int? = null,
 
-    var height: Int? = null
+    var height: Int? = null,
 
-    var weight: Int? = null
+    var weight: Int? = null,
 
     @Enumerated(EnumType.STRING)
     var status: CargoStatus? = null
-}
+)

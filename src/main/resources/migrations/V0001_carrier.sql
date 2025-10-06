@@ -1,5 +1,6 @@
 create table carriers (
-    id int primary key
+    id int primary key,
+    driver_category varchar(50)
 );
 
 create table cars(

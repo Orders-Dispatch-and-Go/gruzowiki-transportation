@@ -1,5 +1,5 @@
 package ru.nsu.krpo.gruzowiki.transportation.service.api.dto.carrier
 
 data class PatchCarrierRequest(
-    val currentAddress: String
+    val driverCategory: String? = null
 )
