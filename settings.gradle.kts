@@ -1,1 +1,1 @@
-rootProject.name = "gruzowiki"
+rootProject.name = "gruzowiki-transportation"
