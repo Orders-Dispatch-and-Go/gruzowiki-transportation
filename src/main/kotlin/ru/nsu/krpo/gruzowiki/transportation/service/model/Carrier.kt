@@ -1,15 +1,20 @@
 package ru.nsu.krpo.gruzowiki.transportation.service.model
 
-import jakarta.persistence.Entity
-import jakarta.persistence.Id
-import jakarta.persistence.OneToMany
-import jakarta.persistence.Table
+import jakarta.persistence.*
 import ru.nsu.krpo.gruzowiki.transportation.service.model.car.Car
+import ru.nsu.krpo.gruzowiki.transportation.service.model.trip.Trip
 
 @Entity
 @Table(name = "carriers")
-class Carrier(@Id val id: Int) {
+class Carrier {
+
+    @Id
+    @Column(name = "id")
+    val Id: Int? = null
+
+    @OneToMany(mappedBy = "owner")
+    var cars: MutableList<Car> = mutableListOf()
 
     @OneToMany(mappedBy = "carrier")
-    var cars: MutableList<Car> = mutableListOf()
+    val trips: MutableList<Trip> = mutableListOf()
 }

@@ -5,26 +5,25 @@ import ru.nsu.krpo.gruzowiki.transportation.service.model.Carrier
 
 @Entity
 @Table(name = "car")
-class Car(type: CarType, length: Int, width: Int, height: Int) {
+class Car {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    var id: Int = 0
+    val id: Int = 0
 
-    @Enumerated(value = EnumType.STRING)
-    @Column(name = "type")
-    val Type: CarType = type
+    @Enumerated(EnumType.STRING)
+    val type: CarType? = null
 
-    @Column(name = "length")
-    val Length: Int = length
+    val length: Int? = null
 
-    @Column(name = "width")
-    val Widht: Int = width
+    val width: Int? = null
 
-    @Column(name = "height")
-    val Height: Int = height
+    val height: Int? = null
+
+    @Column(name = "max_weight")
+    val maxWeight: Int? = null
 
     @ManyToOne
     @JoinColumn(referencedColumnName = "id")
-    var carrier: Carrier? = null
+    var owner: Carrier? = null
 }

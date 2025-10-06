@@ -8,6 +8,7 @@ create table cars(
     length int,
     width int,
     height int,
+    max_weight int,
     owner int references carriers(id)
 );
 
@@ -16,11 +17,17 @@ create table cargo(
     length int,
     width int,
     height int,
-    weight int
+    weight int,
+    status varchar(50)
 );
 
-create table trip(
-
+create table trips(
+    id uuid primary key default gen_random,
+    from int,
+    to int,
+    started_at timestamp,
+    end_at timestamp,
+    status varchar(50),
+    carrier int references carriers(id),
+    car int references cars(id)
 );
-
-
